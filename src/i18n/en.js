@@ -140,7 +140,7 @@ const en = {
   ranStep5Detail: "We provide transparent reporting and updates, ensuring long-term network stability and operational excellence.",
   wdTitle: "Enhancing Customer Experience",
   wdHeading: "Building aesthetic, innovative and powerful websites that drive your business forward",
-  wdDetail1: "In todays digital landscape, having a robust, efficient, and scalable web presence is crucial for success. Our Web Development service helps businesses create custom web-based products that streamline operations, improve efficiency, and enhance customer engagement.",
+  wdDetail1: "In today's digital landscape, having a robust, efficient, and scalable web presence is crucial for success. Our Web Development service helps businesses create custom web-based products that streamline operations, improve efficiency, and enhance customer engagement.",
   wdDetail2: "Whether you are looking to automate processes, improve collaboration, or provide an enhanced customer experience, we build the right web solution tailored to your unique needs.",
   wdProcessHead: "Our Web Development Process",
   wdProcessSubHead: "We follow a structured approach to web development that ensures your project is completed on time, within budget, and to the highest quality standards. Here’s how we work:",
