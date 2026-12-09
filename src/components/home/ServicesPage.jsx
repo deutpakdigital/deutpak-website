@@ -104,6 +104,37 @@ const ServicesPage = ({
         title: t.svcRanF6Title,
         description: t.svcRanF6Desc
       }]
+    }, {
+      id: "marketing",
+      title: t.svcMktTitle,
+      tagline: t.svcMktTagline,
+      desc: t.svcMktDesc,
+      icon: "fa-bullhorn",
+      features: [{
+        icon: "fa-search",
+        title: t.svcMktF1Title,
+        description: t.svcMktF1Desc
+      }, {
+        icon: "fa-ad",
+        title: t.svcMktF2Title,
+        description: t.svcMktF2Desc
+      }, {
+        icon: "fa-hashtag",
+        title: t.svcMktF3Title,
+        description: t.svcMktF3Desc
+      }, {
+        icon: "fa-pen-nib",
+        title: t.svcMktF4Title,
+        description: t.svcMktF4Desc
+      }, {
+        icon: "fa-envelope-open-text",
+        title: t.svcMktF5Title,
+        description: t.svcMktF5Desc
+      }, {
+        icon: "fa-funnel-dollar",
+        title: t.svcMktF6Title,
+        description: t.svcMktF6Desc
+      }]
     }],
     [i, a] = React.useState(!1),
     [o, l] = React.useState(null),
